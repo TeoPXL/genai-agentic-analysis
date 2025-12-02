@@ -1,0 +1,19 @@
+version: '3.9'
+services:
+  severity_app:
+    build: ./app
+    container_name: analysis_app
+    environment:
+      - GENESIS_API=http://ai.genesis.live/api/chat/completions
+      - GENESIS_EMBED=http://ai.genesis.live/ollama/api/embed
+      - GENESIS_MODEL=llama:latest
+      - VECTORSTORE_PATH=/data/vectorstore.pkl
+    volumes:
+      - ./data:/data
+      - ./app:/app
+      - ./projects:/app/projects
+    env_file:
+      - .env
+    extra_hosts:
+      - "ai.genesis.live:100.93.75.28"
+    command: [ "/app/start.sh" ]

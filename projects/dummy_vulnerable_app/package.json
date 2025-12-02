@@ -1,0 +1,9 @@
+{
+    "name": "dummy-app",
+    "version": "1.0.0",
+    "dependencies": {
+        "react": "^18.0.0",
+        "graphql": "^16.0.0",
+        "apollo-server": "^3.0.0"
+    }
+}
