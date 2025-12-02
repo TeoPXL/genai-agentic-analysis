@@ -5,6 +5,8 @@ This project implements an advanced, agentic system for analyzing software sourc
 
 ## Architecture
 
+![System Architecture](media/Diagram-analysis.webp)
+
 The system follows a hierarchical agent architecture:
 
 1.  **Orchestrator**: The central controller that manages the analysis lifecycle. It receives the input (file or directory), coordinates the Stack Analyser, spawns Experts, and aggregates the results.
