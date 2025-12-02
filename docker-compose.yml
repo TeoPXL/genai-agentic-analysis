@@ -10,7 +10,7 @@ services:
       - VECTORSTORE_PATH=/data/vectorstore.pkl
     volumes:
       - ./data:/data
-      - ./app:/app
+      - .:/app
       - ./projects:/app/projects
     env_file:
       - .env
